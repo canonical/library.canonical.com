@@ -526,7 +526,7 @@ class Parser:
     def insert_chip_under_title(self):
         title = self.html.select_one("h1")
         if self.html.body:
-            if title is None and self.html.bady:
+            if title is None and self.html.body:
                 self.insert_h1_if_missing("")
                 title = self.html.select_one("h1")
             if not self.metadata.get("type") is None:
